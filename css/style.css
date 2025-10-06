@@ -1,0 +1,51 @@
+/* обнулення стилів */
+@import url("reset.css");
+
+.title{
+	margin-top: 82px;
+}
+p{
+	color: #7E7F7C;
+	font-size: 12px;
+	letter-spacing: normal;
+	font-family: Lato, sans-serif;
+}
+h1{
+	text-align: center;
+}
+h2{
+	color: #000000;
+	font-size: 16px;
+	font-weight: bold;
+	line-height: 20px;
+
+}
+.section{
+	max-width: 1200px;
+	margin: 0 auto;
+}
+.items{
+	font-size: 0;
+}
+.item{
+	padding-right: 15px;
+	padding-left: 15px;
+	display: inline-block;
+	width: 33.3333%;
+	vertical-align: top;
+}
+.content{
+	font-size: 20px;
+	text-align: justify;
+}
+.img{
+	padding-bottom: 24px;
+	margin-top: 72px;
+	display: block;
+	text-align: center;
+}
+img{
+	
+	margin-bottom: 28px;
+	width: 40px;
+}
